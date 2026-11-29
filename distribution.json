@@ -1191,16 +1191,6 @@
           }
         },
         {
-          "id": "rootrp:snowrealmagic:12.2.7+neoforge",
-          "name": "SnowRealMagic-1.21.1-NeoForge-12.2.7",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 3911825,
-            "MD5": "f1f127df785d74e0c98db9a324ef4b8b",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/SnowRealMagic-1.21.1-NeoForge-12.2.7.jar"
-          }
-        },
-        {
           "id": "curse.maven:sodium-neoforge:0.6.13",
           "name": "sodium-neoforge-0.6.13+mc1.21.1",
           "type": "ForgeMod",
@@ -2509,16 +2499,6 @@
           }
         },
         {
-          "id": "rootrp:snowrealmagic:12.2.7+neoforge",
-          "name": "SnowRealMagic-1.21.1-NeoForge-12.2.7",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 3911825,
-            "MD5": "f1f127df785d74e0c98db9a324ef4b8b",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/SnowRealMagic-1.21.1-NeoForge-12.2.7.jar"
-          }
-        },
-        {
           "id": "curse.maven:sodium-neoforge:0.6.13",
           "name": "sodium-neoforge-0.6.13+mc1.21.1",
           "type": "ForgeMod",
@@ -3468,16 +3448,6 @@
             "size": 423716,
             "MD5": "a80099252d72fe3846e603ed711d0024",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/ShoulderSurfing-NeoForge-1.21.1-5.2.0.jar"
-          }
-        },
-        {
-          "id": "rootrp:snowrealmagic:12.2.7+neoforge",
-          "name": "SnowRealMagic-1.21.1-NeoForge-12.2.7",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 3911825,
-            "MD5": "f1f127df785d74e0c98db9a324ef4b8b",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/SnowRealMagic-1.21.1-NeoForge-12.2.7.jar"
           }
         },
         {
@@ -5004,16 +4974,6 @@
           }
         },
         {
-          "id": "rootrp:snowrealmagic:12.2.7+neoforge",
-          "name": "SnowRealMagic-1.21.1-NeoForge-12.2.7",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 3911825,
-            "MD5": "f1f127df785d74e0c98db9a324ef4b8b",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/SnowRealMagic-1.21.1-NeoForge-12.2.7.jar"
-          }
-        },
-        {
           "id": "curse.maven:sodium-neoforge:0.6.13",
           "name": "sodium-neoforge-0.6.13+mc1.21.1",
           "type": "ForgeMod",
@@ -6413,16 +6373,6 @@
             "size": 423716,
             "MD5": "a80099252d72fe3846e603ed711d0024",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/ShoulderSurfing-NeoForge-1.21.1-5.2.0.jar"
-          }
-        },
-        {
-          "id": "rootrp:snowrealmagic:12.2.7+neoforge",
-          "name": "SnowRealMagic-1.21.1-NeoForge-12.2.7",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 3911825,
-            "MD5": "f1f127df785d74e0c98db9a324ef4b8b",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/SnowRealMagic-1.21.1-NeoForge-12.2.7.jar"
           }
         },
         {
