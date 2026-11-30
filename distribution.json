@@ -391,6 +391,16 @@
           }
         },
         {
+          "id": "rootrp:customnpcs:1.21.1.20251230",
+          "name": "CustomNPCs-Unofficial-NeoForge-1.21.1.20251230",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 10789250,
+            "MD5": "34f52ed3b674bb956b7a0d7f6967c00f",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/CustomNPCs-Unofficial-NeoForge-1.21.1.20251230.jar"
+          }
+        },
+        {
           "id": "curse.maven:customplayermodels:0.6.27",
           "name": "CustomPlayerModels-1.21-0.6.27a",
           "type": "ForgeMod",
@@ -1151,6 +1161,16 @@
           }
         },
         {
+          "id": "rootrp:rootnpc:0.1.0",
+          "name": "rootnpc-0.1.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 136092,
+            "MD5": "e79dda7e899c3ce9e682e949475fb01e",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootnpc-0.1.0.jar"
+          }
+        },
+        {
           "id": "rootrp:rootpets:0.1.0",
           "name": "rootpets-0.1.0",
           "type": "ForgeMod",
@@ -1706,6 +1726,16 @@
             "size": 410690,
             "MD5": "e8f0a3574264bb202c153b90293dc84c",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/curios-neoforge-9.5.1%2B1.21.1.jar"
+          }
+        },
+        {
+          "id": "rootrp:customnpcs:1.21.1.20251230",
+          "name": "CustomNPCs-Unofficial-NeoForge-1.21.1.20251230",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 10789250,
+            "MD5": "34f52ed3b674bb956b7a0d7f6967c00f",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/CustomNPCs-Unofficial-NeoForge-1.21.1.20251230.jar"
           }
         },
         {
@@ -2459,6 +2489,16 @@
           }
         },
         {
+          "id": "rootrp:rootnpc:0.1.0",
+          "name": "rootnpc-0.1.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 136092,
+            "MD5": "e79dda7e899c3ce9e682e949475fb01e",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootnpc-0.1.0.jar"
+          }
+        },
+        {
           "id": "rootrp:rootpets:0.1.0",
           "name": "rootpets-0.1.0",
           "type": "ForgeMod",
@@ -2908,6 +2948,16 @@
             "size": 410690,
             "MD5": "e8f0a3574264bb202c153b90293dc84c",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/curios-neoforge-9.5.1%2B1.21.1.jar"
+          }
+        },
+        {
+          "id": "rootrp:customnpcs:1.21.1.20251230",
+          "name": "CustomNPCs-Unofficial-NeoForge-1.21.1.20251230",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 10789250,
+            "MD5": "34f52ed3b674bb956b7a0d7f6967c00f",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/CustomNPCs-Unofficial-NeoForge-1.21.1.20251230.jar"
           }
         },
         {
@@ -3418,6 +3468,16 @@
             "size": 597037,
             "MD5": "b7b9cd85d2aacab3008c9a6c65c9ffe2",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootmonsters-1.0.0.jar"
+          }
+        },
+        {
+          "id": "rootrp:rootnpc:0.1.0",
+          "name": "rootnpc-0.1.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 136092,
+            "MD5": "e79dda7e899c3ce9e682e949475fb01e",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootnpc-0.1.0.jar"
           }
         },
         {
@@ -3970,6 +4030,16 @@
             "size": 410690,
             "MD5": "e8f0a3574264bb202c153b90293dc84c",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/curios-neoforge-9.5.1%2B1.21.1.jar"
+          }
+        },
+        {
+          "id": "rootrp:customnpcs:1.21.1.20251230",
+          "name": "CustomNPCs-Unofficial-NeoForge-1.21.1.20251230",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 10789250,
+            "MD5": "34f52ed3b674bb956b7a0d7f6967c00f",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/CustomNPCs-Unofficial-NeoForge-1.21.1.20251230.jar"
           }
         },
         {
@@ -4914,6 +4984,16 @@
           }
         },
         {
+          "id": "rootrp:rootnpc:0.1.0",
+          "name": "rootnpc-0.1.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 136092,
+            "MD5": "e79dda7e899c3ce9e682e949475fb01e",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootnpc-0.1.0.jar"
+          }
+        },
+        {
           "id": "rootrp:rootpets:0.1.0",
           "name": "rootpets-0.1.0",
           "type": "ForgeMod",
@@ -5553,6 +5633,16 @@
             "size": 410690,
             "MD5": "e8f0a3574264bb202c153b90293dc84c",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/curios-neoforge-9.5.1%2B1.21.1.jar"
+          }
+        },
+        {
+          "id": "rootrp:customnpcs:1.21.1.20251230",
+          "name": "CustomNPCs-Unofficial-NeoForge-1.21.1.20251230",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 10789250,
+            "MD5": "34f52ed3b674bb956b7a0d7f6967c00f",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/CustomNPCs-Unofficial-NeoForge-1.21.1.20251230.jar"
           }
         },
         {
@@ -6333,6 +6423,16 @@
             "size": 597037,
             "MD5": "b7b9cd85d2aacab3008c9a6c65c9ffe2",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootmonsters-1.0.0.jar"
+          }
+        },
+        {
+          "id": "rootrp:rootnpc:0.1.0",
+          "name": "rootnpc-0.1.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 136092,
+            "MD5": "e79dda7e899c3ce9e682e949475fb01e",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootnpc-0.1.0.jar"
           }
         },
         {
