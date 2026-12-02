@@ -1141,6 +1141,16 @@
           }
         },
         {
+          "id": "rootrp:rootmapfix:1.0.0",
+          "name": "rootmapfix-1.0.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 6455,
+            "MD5": "167bd082753ab5f94c2ecd3bb9699095",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootmapfix-1.0.0.jar"
+          }
+        },
+        {
           "id": "rootrp:rootmobs:1.0.0",
           "name": "rootmobs-1.0.0",
           "type": "ForgeMod",
@@ -2469,6 +2479,16 @@
           }
         },
         {
+          "id": "rootrp:rootmapfix:1.0.0",
+          "name": "rootmapfix-1.0.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 6455,
+            "MD5": "167bd082753ab5f94c2ecd3bb9699095",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootmapfix-1.0.0.jar"
+          }
+        },
+        {
           "id": "rootrp:rootmobs:1.0.0",
           "name": "rootmobs-1.0.0",
           "type": "ForgeMod",
@@ -3448,6 +3468,16 @@
             "size": 2961218,
             "MD5": "c641c726f6127c35b113fe65a0f4e63c",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootjobs-1.0.0.jar"
+          }
+        },
+        {
+          "id": "rootrp:rootmapfix:1.0.0",
+          "name": "rootmapfix-1.0.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 6455,
+            "MD5": "167bd082753ab5f94c2ecd3bb9699095",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootmapfix-1.0.0.jar"
           }
         },
         {
@@ -4964,6 +4994,16 @@
           }
         },
         {
+          "id": "rootrp:rootmapfix:1.0.0",
+          "name": "rootmapfix-1.0.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 6455,
+            "MD5": "167bd082753ab5f94c2ecd3bb9699095",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootmapfix-1.0.0.jar"
+          }
+        },
+        {
           "id": "rootrp:rootmobs:1.0.0",
           "name": "rootmobs-1.0.0",
           "type": "ForgeMod",
@@ -6403,6 +6443,16 @@
             "size": 2961218,
             "MD5": "c641c726f6127c35b113fe65a0f4e63c",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootjobs-1.0.0.jar"
+          }
+        },
+        {
+          "id": "rootrp:rootmapfix:1.0.0",
+          "name": "rootmapfix-1.0.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 6455,
+            "MD5": "167bd082753ab5f94c2ecd3bb9699095",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootmapfix-1.0.0.jar"
           }
         },
         {
