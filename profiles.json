@@ -143,7 +143,7 @@
         "minimum": 4096
       },
       "presets": {
-        "version": 1,
+        "version": 2,
         "files": [
           {
             "file": "options.txt",
@@ -173,6 +173,19 @@
             "set": {
               "maxShadowRenderDistance": "24"
             }
+          },
+          {
+            "file": "config/createsky-client.toml",
+            "format": "toml",
+            "set": {
+              "cloudThickness": "384",
+              "cloudShadows": "true",
+              "shadowStrength": "0.3",
+              "lightShafts": "true",
+              "farClouds": "true",
+              "cloudSteps": "384",
+              "shaftSteps": "32"
+            }
           }
         ]
       },
@@ -195,7 +208,7 @@
         "minimum": 2048
       },
       "presets": {
-        "version": 1,
+        "version": 2,
         "files": [
           {
             "file": "options.txt",
@@ -221,6 +234,15 @@
             "format": "json",
             "set": {
               "scale": 0.75
+            }
+          },
+          {
+            "file": "config/createsky-client.toml",
+            "format": "toml",
+            "set": {
+              "enabled": "false",
+              "cloudShadows": "false",
+              "lightShafts": "false"
             }
           }
         ]

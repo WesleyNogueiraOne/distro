@@ -341,6 +341,16 @@
           }
         },
         {
+          "id": "rootrp:createsky:0.1.2",
+          "name": "createsky-0.1.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 128209,
+            "MD5": "119ee5e92597f1723e5a1b406004a350",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/createsky-0.1.2.jar"
+          }
+        },
+        {
           "id": "curse.maven:createthreadedtrains-neoforge:1.0.0",
           "name": "createthreadedtrains-neoforge-1.21.1-1.0.0",
           "type": "ForgeMod",
@@ -1191,6 +1201,16 @@
           }
         },
         {
+          "id": "rootrp:rootskyfix:1.0.0",
+          "name": "rootskyfix-1.0.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4385,
+            "MD5": "06ebcd571bafc2e67f4c0b44892725ad",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootskyfix-1.0.0.jar"
+          }
+        },
+        {
           "id": "rootrp:scalablelux:0.1.0.1+neoforge.1cb1e91",
           "name": "ScalableLux-0.1.0.1+neoforge.1cb1e91-all",
           "type": "ForgeMod",
@@ -1686,6 +1706,16 @@
             "size": 3328498,
             "MD5": "16d5818298f6332038528cd13bd4ff1a",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/createdeco-2.1.3.jar"
+          }
+        },
+        {
+          "id": "rootrp:createsky:0.1.2",
+          "name": "createsky-0.1.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 128209,
+            "MD5": "119ee5e92597f1723e5a1b406004a350",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/createsky-0.1.2.jar"
           }
         },
         {
@@ -2529,6 +2559,16 @@
           }
         },
         {
+          "id": "rootrp:rootskyfix:1.0.0",
+          "name": "rootskyfix-1.0.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4385,
+            "MD5": "06ebcd571bafc2e67f4c0b44892725ad",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootskyfix-1.0.0.jar"
+          }
+        },
+        {
           "id": "rootrp:scalablelux:0.1.0.1+neoforge.1cb1e91",
           "name": "ScalableLux-0.1.0.1+neoforge.1cb1e91-all",
           "type": "ForgeMod",
@@ -2928,6 +2968,16 @@
             "size": 3328498,
             "MD5": "16d5818298f6332038528cd13bd4ff1a",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/createdeco-2.1.3.jar"
+          }
+        },
+        {
+          "id": "rootrp:createsky:0.1.2",
+          "name": "createsky-0.1.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 128209,
+            "MD5": "119ee5e92597f1723e5a1b406004a350",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/createsky-0.1.2.jar"
           }
         },
         {
@@ -3521,6 +3571,16 @@
           }
         },
         {
+          "id": "rootrp:rootskyfix:1.0.0",
+          "name": "rootskyfix-1.0.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4385,
+            "MD5": "06ebcd571bafc2e67f4c0b44892725ad",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootskyfix-1.0.0.jar"
+          }
+        },
+        {
           "id": "rootrp:sereneseasons:10.1.0.9",
           "name": "SereneSeasons-neoforge-1.21.1-10.1.0.9",
           "type": "ForgeMod",
@@ -3832,16 +3892,6 @@
           }
         },
         {
-          "id": "rootrp:betterclouds:1.13.11+1.21.1-neoforge",
-          "name": "better-clouds-1.13.11+1.21.1-neoforge",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 817079,
-            "MD5": "7b844ad0568fbbd2aea9ad12ebc7b398",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/better-clouds-1.13.11%2B1.21.1-neoforge.jar"
-          }
-        },
-        {
           "id": "rootrp:betteranimationscollection:21.1.1",
           "name": "BetterAnimationsCollection-v21.1.1-1.21.1-NeoForge",
           "type": "ForgeMod",
@@ -4010,6 +4060,16 @@
             "size": 3328498,
             "MD5": "16d5818298f6332038528cd13bd4ff1a",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/createdeco-2.1.3.jar"
+          }
+        },
+        {
+          "id": "rootrp:createsky:0.1.2",
+          "name": "createsky-0.1.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 128209,
+            "MD5": "119ee5e92597f1723e5a1b406004a350",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/createsky-0.1.2.jar"
           }
         },
         {
@@ -5044,6 +5104,16 @@
           }
         },
         {
+          "id": "rootrp:rootskyfix:1.0.0",
+          "name": "rootskyfix-1.0.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4385,
+            "MD5": "06ebcd571bafc2e67f4c0b44892725ad",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootskyfix-1.0.0.jar"
+          }
+        },
+        {
           "id": "rootrp:scalablelux:0.1.0.1+neoforge.1cb1e91",
           "name": "ScalableLux-0.1.0.1+neoforge.1cb1e91-all",
           "type": "ForgeMod",
@@ -5297,7 +5367,7 @@
         }
       },
       "presets": {
-        "version": 1,
+        "version": 2,
         "files": [
           {
             "file": "options.txt",
@@ -5326,6 +5396,19 @@
             "format": "properties",
             "set": {
               "maxShadowRenderDistance": "24"
+            }
+          },
+          {
+            "file": "config/createsky-client.toml",
+            "format": "toml",
+            "set": {
+              "cloudThickness": "384",
+              "cloudShadows": "true",
+              "shadowStrength": "0.3",
+              "lightShafts": "true",
+              "farClouds": "true",
+              "cloudSteps": "384",
+              "shaftSteps": "32"
             }
           }
         ]
@@ -5623,6 +5706,16 @@
             "size": 3328498,
             "MD5": "16d5818298f6332038528cd13bd4ff1a",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/createdeco-2.1.3.jar"
+          }
+        },
+        {
+          "id": "rootrp:createsky:0.1.2",
+          "name": "createsky-0.1.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 128209,
+            "MD5": "119ee5e92597f1723e5a1b406004a350",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/createsky-0.1.2.jar"
           }
         },
         {
@@ -6496,6 +6589,16 @@
           }
         },
         {
+          "id": "rootrp:rootskyfix:1.0.0",
+          "name": "rootskyfix-1.0.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4385,
+            "MD5": "06ebcd571bafc2e67f4c0b44892725ad",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootskyfix-1.0.0.jar"
+          }
+        },
+        {
           "id": "rootrp:scalablelux:0.1.0.1+neoforge.1cb1e91",
           "name": "ScalableLux-0.1.0.1+neoforge.1cb1e91-all",
           "type": "ForgeMod",
@@ -6629,7 +6732,7 @@
         }
       },
       "presets": {
-        "version": 1,
+        "version": 2,
         "files": [
           {
             "file": "options.txt",
@@ -6655,6 +6758,15 @@
             "format": "json",
             "set": {
               "scale": 0.75
+            }
+          },
+          {
+            "file": "config/createsky-client.toml",
+            "format": "toml",
+            "set": {
+              "enabled": "false",
+              "cloudShadows": "false",
+              "lightShafts": "false"
             }
           }
         ]
