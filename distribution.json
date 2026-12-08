@@ -2727,6 +2727,16 @@
             "MD5": "7617648be8472946beb2795680161aba",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/weaponmaster_ydm-1.21.1-neoforge-4.2.7.jar"
           }
+        },
+        {
+          "id": "rootrp:worldedit:7.3.8+6939-7d32b45",
+          "name": "worldedit-mod-7.3.8",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 6222854,
+            "MD5": "f5d6f09ca5c4b1958780d01a099b779d",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/worldedit-mod-7.3.8.jar"
+          }
         }
       ],
       "access": [
