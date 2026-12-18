@@ -1,0 +1,18 @@
+{
+ "pack": {
+  "version": "1.0.0",
+  "url": "https://wesleynogueiraone.github.io/distro/mobile/RootRP-Mobile-1.0.0.mrpack",
+  "sha1": "d0b10e9f191ced2fac82083e4a73add034b71001",
+  "size": 542970,
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.248"
+ },
+ "server": "sd-br10.blazebr.com:25899",
+ "app": {
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "url": "https://github.com/WesleyNogueiraOne/RootClient-Mobile/releases/latest",
+  "required": false
+ },
+ "news": ""
+}
