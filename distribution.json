@@ -5377,7 +5377,7 @@
         }
       },
       "presets": {
-        "version": 2,
+        "version": 3,
         "files": [
           {
             "file": "options.txt",
@@ -6742,7 +6742,7 @@
         }
       },
       "presets": {
-        "version": 2,
+        "version": 3,
         "files": [
           {
             "file": "options.txt",
