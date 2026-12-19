@@ -1362,7 +1362,7 @@
         }
       ],
       "access": [
-        "APOIADOR"
+        "APOIADOR:3"
       ],
       "javaOptions": {
         "ram": {
