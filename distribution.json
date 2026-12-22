@@ -2479,6 +2479,16 @@
           }
         },
         {
+          "id": "rootrp:rootadmin:0.3.1",
+          "name": "rootadmin-0.3.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2968207,
+            "MD5": "d77819e6b30920a334c0d50ec9047727",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.3.1.jar"
+          }
+        },
+        {
           "id": "rootrp:rootarena:0.1.2",
           "name": "rootarena-0.1.2",
           "type": "ForgeMod",
