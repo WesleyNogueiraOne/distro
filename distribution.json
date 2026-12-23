@@ -1121,6 +1121,16 @@
           }
         },
         {
+          "id": "rootrp:rootadmin:0.4.1",
+          "name": "rootadmin-0.4.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3003881,
+            "MD5": "b5e9d7ffabac23f4b1ac54de242484c7",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.4.1.jar"
+          }
+        },
+        {
           "id": "rootrp:rootarena:0.1.2",
           "name": "rootarena-0.1.2",
           "type": "ForgeMod",
@@ -1178,6 +1188,16 @@
             "size": 597037,
             "MD5": "b7b9cd85d2aacab3008c9a6c65c9ffe2",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootmonsters-1.0.0.jar"
+          }
+        },
+        {
+          "id": "rootrp:rootnevoa:0.1.1",
+          "name": "rootnevoa-0.1.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 99763,
+            "MD5": "4b6422de98b40aaeebbf13d89deb1d62",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootnevoa-0.1.1.jar"
           }
         },
         {
@@ -3521,6 +3541,16 @@
           }
         },
         {
+          "id": "rootrp:rootadmin:0.4.1",
+          "name": "rootadmin-0.4.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3003881,
+            "MD5": "b5e9d7ffabac23f4b1ac54de242484c7",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.4.1.jar"
+          }
+        },
+        {
           "id": "rootrp:rootarena:0.1.2",
           "name": "rootarena-0.1.2",
           "type": "ForgeMod",
@@ -3578,6 +3608,16 @@
             "size": 597037,
             "MD5": "b7b9cd85d2aacab3008c9a6c65c9ffe2",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootmonsters-1.0.0.jar"
+          }
+        },
+        {
+          "id": "rootrp:rootnevoa:0.1.1",
+          "name": "rootnevoa-0.1.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 99763,
+            "MD5": "4b6422de98b40aaeebbf13d89deb1d62",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootnevoa-0.1.1.jar"
           }
         },
         {
@@ -5054,6 +5094,16 @@
           }
         },
         {
+          "id": "rootrp:rootadmin:0.4.1",
+          "name": "rootadmin-0.4.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3003881,
+            "MD5": "b5e9d7ffabac23f4b1ac54de242484c7",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.4.1.jar"
+          }
+        },
+        {
           "id": "rootrp:rootarena:0.1.2",
           "name": "rootarena-0.1.2",
           "type": "ForgeMod",
@@ -5111,6 +5161,16 @@
             "size": 597037,
             "MD5": "b7b9cd85d2aacab3008c9a6c65c9ffe2",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootmonsters-1.0.0.jar"
+          }
+        },
+        {
+          "id": "rootrp:rootnevoa:0.1.1",
+          "name": "rootnevoa-0.1.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 99763,
+            "MD5": "4b6422de98b40aaeebbf13d89deb1d62",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootnevoa-0.1.1.jar"
           }
         },
         {
@@ -6539,6 +6599,16 @@
           }
         },
         {
+          "id": "rootrp:rootadmin:0.4.1",
+          "name": "rootadmin-0.4.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3003881,
+            "MD5": "b5e9d7ffabac23f4b1ac54de242484c7",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.4.1.jar"
+          }
+        },
+        {
           "id": "rootrp:rootarena:0.1.2",
           "name": "rootarena-0.1.2",
           "type": "ForgeMod",
@@ -6596,6 +6666,16 @@
             "size": 597037,
             "MD5": "b7b9cd85d2aacab3008c9a6c65c9ffe2",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootmonsters-1.0.0.jar"
+          }
+        },
+        {
+          "id": "rootrp:rootnevoa:0.1.1",
+          "name": "rootnevoa-0.1.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 99763,
+            "MD5": "4b6422de98b40aaeebbf13d89deb1d62",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootnevoa-0.1.1.jar"
           }
         },
         {
