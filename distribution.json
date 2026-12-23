@@ -2479,13 +2479,13 @@
           }
         },
         {
-          "id": "rootrp:rootadmin:0.3.2",
-          "name": "rootadmin-0.3.2",
+          "id": "rootrp:rootadmin:0.4.0",
+          "name": "rootadmin-0.4.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 2968280,
-            "MD5": "361b554f07bd8d630e23ff0ac25264fa",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.3.2.jar"
+            "size": 3003321,
+            "MD5": "59fbd733552c1adbd6e90e75333b250b",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.4.0.jar"
           }
         },
         {
