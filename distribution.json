@@ -1151,6 +1151,16 @@
           }
         },
         {
+          "id": "rootrp:rootespelhos:0.1.0",
+          "name": "rootespelhos-0.1.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 31255,
+            "MD5": "e96fbb68a024d488d724252d0f4c243b",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootespelhos-0.1.0.jar"
+          }
+        },
+        {
           "id": "rootrp:rootjobs:1.0.0",
           "name": "rootjobs-1.0.0",
           "type": "ForgeMod",
@@ -1378,6 +1388,36 @@
             "size": 1147028,
             "MD5": "d132f321a07f6d4f3aae63a6a4462e9b",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/walkers-5.8.13.jar"
+          }
+        },
+        {
+          "id": "rootrp:waterframes:3.0.0-alpha.2",
+          "name": "waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 570318,
+            "MD5": "c4145a8e22e4b3f3e20f9fde4f24e8dd",
+            "url": "https://cdn.modrinth.com/data/eBzFuVTM/versions/k9CuyOlM/waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.2.jar"
+          }
+        },
+        {
+          "id": "rootrp:watermedia_binaries:3.0.4",
+          "name": "watermedia_binaries-3.0.4",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 152516392,
+            "MD5": "ef71e5cfe59d80966ab3b5b8825836e8",
+            "url": "https://cdn.modrinth.com/data/4997XcoK/versions/1SMre5UN/watermedia_binaries-3.0.4.jar"
+          }
+        },
+        {
+          "id": "rootrp:watermedia:3.0.4",
+          "name": "watermedia-3.0.4",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3481766,
+            "MD5": "250b818a3d7381812b30346eaca220ca",
+            "url": "https://cdn.modrinth.com/data/G922NeHS/versions/Gx14WSSj/watermedia-3.0.4.jar"
           }
         },
         {
@@ -2539,6 +2579,16 @@
           }
         },
         {
+          "id": "rootrp:rootespelhos:0.1.0",
+          "name": "rootespelhos-0.1.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 31255,
+            "MD5": "e96fbb68a024d488d724252d0f4c243b",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootespelhos-0.1.0.jar"
+          }
+        },
+        {
           "id": "rootrp:rootjobs:1.0.0",
           "name": "rootjobs-1.0.0",
           "type": "ForgeMod",
@@ -2756,6 +2806,36 @@
             "size": 1147028,
             "MD5": "d132f321a07f6d4f3aae63a6a4462e9b",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/walkers-5.8.13.jar"
+          }
+        },
+        {
+          "id": "rootrp:waterframes:3.0.0-alpha.2",
+          "name": "waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 570318,
+            "MD5": "c4145a8e22e4b3f3e20f9fde4f24e8dd",
+            "url": "https://cdn.modrinth.com/data/eBzFuVTM/versions/k9CuyOlM/waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.2.jar"
+          }
+        },
+        {
+          "id": "rootrp:watermedia_binaries:3.0.4",
+          "name": "watermedia_binaries-3.0.4",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 152516392,
+            "MD5": "ef71e5cfe59d80966ab3b5b8825836e8",
+            "url": "https://cdn.modrinth.com/data/4997XcoK/versions/1SMre5UN/watermedia_binaries-3.0.4.jar"
+          }
+        },
+        {
+          "id": "rootrp:watermedia:3.0.4",
+          "name": "watermedia-3.0.4",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3481766,
+            "MD5": "250b818a3d7381812b30346eaca220ca",
+            "url": "https://cdn.modrinth.com/data/G922NeHS/versions/Gx14WSSj/watermedia-3.0.4.jar"
           }
         },
         {
@@ -3591,6 +3671,16 @@
           }
         },
         {
+          "id": "rootrp:rootespelhos:0.1.0",
+          "name": "rootespelhos-0.1.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 31255,
+            "MD5": "e96fbb68a024d488d724252d0f4c243b",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootespelhos-0.1.0.jar"
+          }
+        },
+        {
           "id": "rootrp:rootjobs:1.0.0",
           "name": "rootjobs-1.0.0",
           "type": "ForgeMod",
@@ -3778,6 +3868,36 @@
             "size": 1147028,
             "MD5": "d132f321a07f6d4f3aae63a6a4462e9b",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/walkers-5.8.13.jar"
+          }
+        },
+        {
+          "id": "rootrp:waterframes:3.0.0-alpha.2",
+          "name": "waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 570318,
+            "MD5": "c4145a8e22e4b3f3e20f9fde4f24e8dd",
+            "url": "https://cdn.modrinth.com/data/eBzFuVTM/versions/k9CuyOlM/waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.2.jar"
+          }
+        },
+        {
+          "id": "rootrp:watermedia_binaries:3.0.4",
+          "name": "watermedia_binaries-3.0.4",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 152516392,
+            "MD5": "ef71e5cfe59d80966ab3b5b8825836e8",
+            "url": "https://cdn.modrinth.com/data/4997XcoK/versions/1SMre5UN/watermedia_binaries-3.0.4.jar"
+          }
+        },
+        {
+          "id": "rootrp:watermedia:3.0.4",
+          "name": "watermedia-3.0.4",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3481766,
+            "MD5": "250b818a3d7381812b30346eaca220ca",
+            "url": "https://cdn.modrinth.com/data/G922NeHS/versions/Gx14WSSj/watermedia-3.0.4.jar"
           }
         },
         {
@@ -5154,6 +5274,16 @@
           }
         },
         {
+          "id": "rootrp:rootespelhos:0.1.0",
+          "name": "rootespelhos-0.1.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 31255,
+            "MD5": "e96fbb68a024d488d724252d0f4c243b",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootespelhos-0.1.0.jar"
+          }
+        },
+        {
           "id": "rootrp:rootjobs:1.0.0",
           "name": "rootjobs-1.0.0",
           "type": "ForgeMod",
@@ -5431,6 +5561,36 @@
             "size": 1147028,
             "MD5": "d132f321a07f6d4f3aae63a6a4462e9b",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/walkers-5.8.13.jar"
+          }
+        },
+        {
+          "id": "rootrp:waterframes:3.0.0-alpha.2",
+          "name": "waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 570318,
+            "MD5": "c4145a8e22e4b3f3e20f9fde4f24e8dd",
+            "url": "https://cdn.modrinth.com/data/eBzFuVTM/versions/k9CuyOlM/waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.2.jar"
+          }
+        },
+        {
+          "id": "rootrp:watermedia_binaries:3.0.4",
+          "name": "watermedia_binaries-3.0.4",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 152516392,
+            "MD5": "ef71e5cfe59d80966ab3b5b8825836e8",
+            "url": "https://cdn.modrinth.com/data/4997XcoK/versions/1SMre5UN/watermedia_binaries-3.0.4.jar"
+          }
+        },
+        {
+          "id": "rootrp:watermedia:3.0.4",
+          "name": "watermedia-3.0.4",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3481766,
+            "MD5": "250b818a3d7381812b30346eaca220ca",
+            "url": "https://cdn.modrinth.com/data/G922NeHS/versions/Gx14WSSj/watermedia-3.0.4.jar"
           }
         },
         {
@@ -6669,6 +6829,16 @@
           }
         },
         {
+          "id": "rootrp:rootespelhos:0.1.0",
+          "name": "rootespelhos-0.1.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 31255,
+            "MD5": "e96fbb68a024d488d724252d0f4c243b",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootespelhos-0.1.0.jar"
+          }
+        },
+        {
           "id": "rootrp:rootjobs:1.0.0",
           "name": "rootjobs-1.0.0",
           "type": "ForgeMod",
@@ -6866,6 +7036,36 @@
             "size": 1147028,
             "MD5": "d132f321a07f6d4f3aae63a6a4462e9b",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/walkers-5.8.13.jar"
+          }
+        },
+        {
+          "id": "rootrp:waterframes:3.0.0-alpha.2",
+          "name": "waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 570318,
+            "MD5": "c4145a8e22e4b3f3e20f9fde4f24e8dd",
+            "url": "https://cdn.modrinth.com/data/eBzFuVTM/versions/k9CuyOlM/waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.2.jar"
+          }
+        },
+        {
+          "id": "rootrp:watermedia_binaries:3.0.4",
+          "name": "watermedia_binaries-3.0.4",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 152516392,
+            "MD5": "ef71e5cfe59d80966ab3b5b8825836e8",
+            "url": "https://cdn.modrinth.com/data/4997XcoK/versions/1SMre5UN/watermedia_binaries-3.0.4.jar"
+          }
+        },
+        {
+          "id": "rootrp:watermedia:3.0.4",
+          "name": "watermedia-3.0.4",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3481766,
+            "MD5": "250b818a3d7381812b30346eaca220ca",
+            "url": "https://cdn.modrinth.com/data/G922NeHS/versions/Gx14WSSj/watermedia-3.0.4.jar"
           }
         },
         {
