@@ -22,7 +22,7 @@
       "description": "Modpack oficial do Root RP",
       "icon": "icon.png",
       "version": "1.0.0",
-      "address": "sd-br10.blazebr.com:25899",
+      "address": "sd-br12.blazebr.com:26233",
       "minecraftVersion": "1.21.1",
       "discord": {
         "clientId": "1572333823646240768",
@@ -1440,7 +1440,7 @@
       "description": "Versão da staff",
       "icon": "icon.png",
       "version": "1.0.0",
-      "address": "sd-br10.blazebr.com:25899",
+      "address": "sd-br12.blazebr.com:26233",
       "minecraftVersion": "1.21.1",
       "discord": {
         "clientId": "1572333823646240768",
@@ -2792,7 +2792,7 @@
       "description": "Versão do time de marketing",
       "icon": "icon.png",
       "version": "1.0.0",
-      "address": "sd-br10.blazebr.com:25899",
+      "address": "sd-br12.blazebr.com:26233",
       "minecraftVersion": "1.21.1",
       "discord": {
         "clientId": "1572333823646240768",
@@ -3804,7 +3804,7 @@
       "description": "Visual e sons caprichados: chuva, partículas, nuvens, animações de comer e beber. Pra PC bom.",
       "icon": "icon.png",
       "version": "1.0.0",
-      "address": "sd-br10.blazebr.com:25899",
+      "address": "sd-br12.blazebr.com:26233",
       "minecraftVersion": "1.21.1",
       "discord": {
         "clientId": "1572333823646240768",
@@ -5550,7 +5550,7 @@
       "description": "Feita pra PC fraco: tira o que pesa e soma otimizações. Roda liso.",
       "icon": "icon.png",
       "version": "1.0.0",
-      "address": "sd-br10.blazebr.com:25899",
+      "address": "sd-br12.blazebr.com:26233",
       "minecraftVersion": "1.21.1",
       "discord": {
         "clientId": "1572333823646240768",
@@ -6941,12 +6941,13 @@
       "address": "sd-br12.blazebr.com:26233",
       "minecraftVersion": "1.21.1",
       "discord": {
-        "clientId": "",
-        "smallImageText": "Meu Servidor",
-        "smallImageKey": "icon"
+        "clientId": "1572333823646240768",
+        "shortId": "Root RP",
+        "largeImageKey": "icon",
+        "largeImageText": "Root RP · rootrp.com.br"
       },
       "mainServer": false,
-      "autoconnect": false,
+      "autoconnect": true,
       "modules": [
         {
           "id": "curse.maven:neoforge-installer:21.1.264",
