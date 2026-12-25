@@ -1115,29 +1115,29 @@
           "name": "root_skills-1.0.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 2820710,
-            "MD5": "fcb3a9d236701bdf5d16a9abeed14ec8",
+            "size": 2820786,
+            "MD5": "dc52719af41a54a256b2c011a20755b2",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/root_skills-1.0.0.jar"
           }
         },
         {
-          "id": "rootrp:rootadmin:0.4.1",
-          "name": "rootadmin-0.4.1",
+          "id": "rootrp:rootadmin:0.5.0",
+          "name": "rootadmin-0.5.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 3003881,
-            "MD5": "b5e9d7ffabac23f4b1ac54de242484c7",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.4.1.jar"
+            "size": 3021352,
+            "MD5": "34f74b776346d8a63e2ddf7a44a0bc9c",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.5.0.jar"
           }
         },
         {
-          "id": "rootrp:rootarena:0.1.2",
-          "name": "rootarena-0.1.2",
+          "id": "rootrp:rootarena:0.1.3",
+          "name": "rootarena-0.1.3",
           "type": "ForgeMod",
           "artifact": {
-            "size": 358655,
-            "MD5": "680e525acd280696d8f12e93534818ee",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootarena-0.1.2.jar"
+            "size": 360723,
+            "MD5": "c65f9faa17b398cd73f4f24c4617eb1b",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootarena-0.1.3.jar"
           }
         },
         {
@@ -1201,13 +1201,13 @@
           }
         },
         {
-          "id": "rootrp:rootnpc:0.1.12",
-          "name": "rootnpc-0.1.12",
+          "id": "rootrp:rootnpc:0.1.13",
+          "name": "rootnpc-0.1.13",
           "type": "ForgeMod",
           "artifact": {
-            "size": 182470,
-            "MD5": "933bf36b125c6fb7a9ac1d7b5d5a89d2",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootnpc-0.1.12.jar"
+            "size": 183138,
+            "MD5": "b96197e5b3981c1aa28c38d680544e75",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootnpc-0.1.13.jar"
           }
         },
         {
@@ -2493,29 +2493,29 @@
           "name": "root_skills-1.0.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 2820710,
-            "MD5": "fcb3a9d236701bdf5d16a9abeed14ec8",
+            "size": 2820786,
+            "MD5": "dc52719af41a54a256b2c011a20755b2",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/root_skills-1.0.0.jar"
           }
         },
         {
-          "id": "rootrp:rootadmin:0.4.1",
-          "name": "rootadmin-0.4.1",
+          "id": "rootrp:rootadmin:0.5.0",
+          "name": "rootadmin-0.5.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 3003881,
-            "MD5": "b5e9d7ffabac23f4b1ac54de242484c7",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.4.1.jar"
+            "size": 3021352,
+            "MD5": "34f74b776346d8a63e2ddf7a44a0bc9c",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.5.0.jar"
           }
         },
         {
-          "id": "rootrp:rootarena:0.1.2",
-          "name": "rootarena-0.1.2",
+          "id": "rootrp:rootarena:0.1.3",
+          "name": "rootarena-0.1.3",
           "type": "ForgeMod",
           "artifact": {
-            "size": 358655,
-            "MD5": "680e525acd280696d8f12e93534818ee",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootarena-0.1.2.jar"
+            "size": 360723,
+            "MD5": "c65f9faa17b398cd73f4f24c4617eb1b",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootarena-0.1.3.jar"
           }
         },
         {
@@ -2579,13 +2579,13 @@
           }
         },
         {
-          "id": "rootrp:rootnpc:0.1.12",
-          "name": "rootnpc-0.1.12",
+          "id": "rootrp:rootnpc:0.1.13",
+          "name": "rootnpc-0.1.13",
           "type": "ForgeMod",
           "artifact": {
-            "size": 182470,
-            "MD5": "933bf36b125c6fb7a9ac1d7b5d5a89d2",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootnpc-0.1.12.jar"
+            "size": 183138,
+            "MD5": "b96197e5b3981c1aa28c38d680544e75",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootnpc-0.1.13.jar"
           }
         },
         {
@@ -3535,29 +3535,29 @@
           "name": "root_skills-1.0.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 2820710,
-            "MD5": "fcb3a9d236701bdf5d16a9abeed14ec8",
+            "size": 2820786,
+            "MD5": "dc52719af41a54a256b2c011a20755b2",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/root_skills-1.0.0.jar"
           }
         },
         {
-          "id": "rootrp:rootadmin:0.4.1",
-          "name": "rootadmin-0.4.1",
+          "id": "rootrp:rootadmin:0.5.0",
+          "name": "rootadmin-0.5.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 3003881,
-            "MD5": "b5e9d7ffabac23f4b1ac54de242484c7",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.4.1.jar"
+            "size": 3021352,
+            "MD5": "34f74b776346d8a63e2ddf7a44a0bc9c",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.5.0.jar"
           }
         },
         {
-          "id": "rootrp:rootarena:0.1.2",
-          "name": "rootarena-0.1.2",
+          "id": "rootrp:rootarena:0.1.3",
+          "name": "rootarena-0.1.3",
           "type": "ForgeMod",
           "artifact": {
-            "size": 358655,
-            "MD5": "680e525acd280696d8f12e93534818ee",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootarena-0.1.2.jar"
+            "size": 360723,
+            "MD5": "c65f9faa17b398cd73f4f24c4617eb1b",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootarena-0.1.3.jar"
           }
         },
         {
@@ -3621,13 +3621,13 @@
           }
         },
         {
-          "id": "rootrp:rootnpc:0.1.12",
-          "name": "rootnpc-0.1.12",
+          "id": "rootrp:rootnpc:0.1.13",
+          "name": "rootnpc-0.1.13",
           "type": "ForgeMod",
           "artifact": {
-            "size": 182470,
-            "MD5": "933bf36b125c6fb7a9ac1d7b5d5a89d2",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootnpc-0.1.12.jar"
+            "size": 183138,
+            "MD5": "b96197e5b3981c1aa28c38d680544e75",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootnpc-0.1.13.jar"
           }
         },
         {
@@ -5088,29 +5088,29 @@
           "name": "root_skills-1.0.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 2820710,
-            "MD5": "fcb3a9d236701bdf5d16a9abeed14ec8",
+            "size": 2820786,
+            "MD5": "dc52719af41a54a256b2c011a20755b2",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/root_skills-1.0.0.jar"
           }
         },
         {
-          "id": "rootrp:rootadmin:0.4.1",
-          "name": "rootadmin-0.4.1",
+          "id": "rootrp:rootadmin:0.5.0",
+          "name": "rootadmin-0.5.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 3003881,
-            "MD5": "b5e9d7ffabac23f4b1ac54de242484c7",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.4.1.jar"
+            "size": 3021352,
+            "MD5": "34f74b776346d8a63e2ddf7a44a0bc9c",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.5.0.jar"
           }
         },
         {
-          "id": "rootrp:rootarena:0.1.2",
-          "name": "rootarena-0.1.2",
+          "id": "rootrp:rootarena:0.1.3",
+          "name": "rootarena-0.1.3",
           "type": "ForgeMod",
           "artifact": {
-            "size": 358655,
-            "MD5": "680e525acd280696d8f12e93534818ee",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootarena-0.1.2.jar"
+            "size": 360723,
+            "MD5": "c65f9faa17b398cd73f4f24c4617eb1b",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootarena-0.1.3.jar"
           }
         },
         {
@@ -5174,13 +5174,13 @@
           }
         },
         {
-          "id": "rootrp:rootnpc:0.1.12",
-          "name": "rootnpc-0.1.12",
+          "id": "rootrp:rootnpc:0.1.13",
+          "name": "rootnpc-0.1.13",
           "type": "ForgeMod",
           "artifact": {
-            "size": 182470,
-            "MD5": "933bf36b125c6fb7a9ac1d7b5d5a89d2",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootnpc-0.1.12.jar"
+            "size": 183138,
+            "MD5": "b96197e5b3981c1aa28c38d680544e75",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootnpc-0.1.13.jar"
           }
         },
         {
@@ -6593,29 +6593,29 @@
           "name": "root_skills-1.0.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 2820710,
-            "MD5": "fcb3a9d236701bdf5d16a9abeed14ec8",
+            "size": 2820786,
+            "MD5": "dc52719af41a54a256b2c011a20755b2",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/root_skills-1.0.0.jar"
           }
         },
         {
-          "id": "rootrp:rootadmin:0.4.1",
-          "name": "rootadmin-0.4.1",
+          "id": "rootrp:rootadmin:0.5.0",
+          "name": "rootadmin-0.5.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 3003881,
-            "MD5": "b5e9d7ffabac23f4b1ac54de242484c7",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.4.1.jar"
+            "size": 3021352,
+            "MD5": "34f74b776346d8a63e2ddf7a44a0bc9c",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.5.0.jar"
           }
         },
         {
-          "id": "rootrp:rootarena:0.1.2",
-          "name": "rootarena-0.1.2",
+          "id": "rootrp:rootarena:0.1.3",
+          "name": "rootarena-0.1.3",
           "type": "ForgeMod",
           "artifact": {
-            "size": 358655,
-            "MD5": "680e525acd280696d8f12e93534818ee",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootarena-0.1.2.jar"
+            "size": 360723,
+            "MD5": "c65f9faa17b398cd73f4f24c4617eb1b",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootarena-0.1.3.jar"
           }
         },
         {
@@ -6679,13 +6679,13 @@
           }
         },
         {
-          "id": "rootrp:rootnpc:0.1.12",
-          "name": "rootnpc-0.1.12",
+          "id": "rootrp:rootnpc:0.1.13",
+          "name": "rootnpc-0.1.13",
           "type": "ForgeMod",
           "artifact": {
-            "size": 182470,
-            "MD5": "933bf36b125c6fb7a9ac1d7b5d5a89d2",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootnpc-0.1.12.jar"
+            "size": 183138,
+            "MD5": "b96197e5b3981c1aa28c38d680544e75",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootnpc-0.1.13.jar"
           }
         },
         {
