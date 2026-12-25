@@ -260,21 +260,6 @@
         "sound_physics_remastered",
         "spatial_gui"
       ]
-    },
-    {
-      "id": "AMT",
-      "name": "A.M.T",
-      "description": "Gravações fora do Root RP",
-      "folder": "mods-amt",
-      "standalone": true,
-      "address": "sd-br12.blazebr.com:26233",
-      "access": [
-        "STAFF",
-        "MANAGER",
-        "ADMIN",
-        "OWNER"
-      ],
-      "exclude": []
     }
   ]
 }

@@ -1161,6 +1161,16 @@
           }
         },
         {
+          "id": "rootrp:rootlobby:0.1.1",
+          "name": "rootlobby-0.1.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 86111,
+            "MD5": "10fe582f03d952c9405558f4613acac5",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootlobby-0.1.1.jar"
+          }
+        },
+        {
           "id": "rootrp:rootmapfix:1.0.0",
           "name": "rootmapfix-1.0.0",
           "type": "ForgeMod",
@@ -2539,6 +2549,16 @@
           }
         },
         {
+          "id": "rootrp:rootlobby:0.1.1",
+          "name": "rootlobby-0.1.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 86111,
+            "MD5": "10fe582f03d952c9405558f4613acac5",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootlobby-0.1.1.jar"
+          }
+        },
+        {
           "id": "rootrp:rootmapfix:1.0.0",
           "name": "rootmapfix-1.0.0",
           "type": "ForgeMod",
@@ -3578,6 +3598,16 @@
             "size": 4451899,
             "MD5": "d4cb9d34a753880e9b3f5d69c01043cd",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootjobs-1.0.0.jar"
+          }
+        },
+        {
+          "id": "rootrp:rootlobby:0.1.1",
+          "name": "rootlobby-0.1.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 86111,
+            "MD5": "10fe582f03d952c9405558f4613acac5",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootlobby-0.1.1.jar"
           }
         },
         {
@@ -5134,6 +5164,16 @@
           }
         },
         {
+          "id": "rootrp:rootlobby:0.1.1",
+          "name": "rootlobby-0.1.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 86111,
+            "MD5": "10fe582f03d952c9405558f4613acac5",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootlobby-0.1.1.jar"
+          }
+        },
+        {
           "id": "rootrp:rootmapfix:1.0.0",
           "name": "rootmapfix-1.0.0",
           "type": "ForgeMod",
@@ -6636,6 +6676,16 @@
             "size": 4451899,
             "MD5": "d4cb9d34a753880e9b3f5d69c01043cd",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootjobs-1.0.0.jar"
+          }
+        },
+        {
+          "id": "rootrp:rootlobby:0.1.1",
+          "name": "rootlobby-0.1.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 86111,
+            "MD5": "10fe582f03d952c9405558f4613acac5",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootlobby-0.1.1.jar"
           }
         },
         {
