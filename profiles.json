@@ -7,7 +7,7 @@
       "folder": "mods",
       "main": true,
       "access": [
-        "APOIADOR:3"
+        "APOIADOR"
       ],
       "ram": {
         "recommended": 4096,
