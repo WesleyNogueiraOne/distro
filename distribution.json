@@ -61,8 +61,8 @@
           "type": "File",
           "extractTo": "kubejs",
           "artifact": {
-            "size": 127604,
-            "MD5": "4a6cec9a79cbfe5574195a77a6859681",
+            "size": 126861,
+            "MD5": "a5a9fec12f11348a66ce088cd87af3e6",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/kubejs.zip",
             "path": "files/kubejs-pack/1.0.0/kubejs-pack-1.0.0.zip"
           }
@@ -1509,8 +1509,8 @@
           "type": "File",
           "extractTo": "kubejs",
           "artifact": {
-            "size": 127604,
-            "MD5": "4a6cec9a79cbfe5574195a77a6859681",
+            "size": 126861,
+            "MD5": "a5a9fec12f11348a66ce088cd87af3e6",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/kubejs.zip",
             "path": "files/kubejs-pack/1.0.0/kubejs-pack-1.0.0.zip"
           }
@@ -2891,8 +2891,8 @@
           "type": "File",
           "extractTo": "kubejs",
           "artifact": {
-            "size": 127604,
-            "MD5": "4a6cec9a79cbfe5574195a77a6859681",
+            "size": 126861,
+            "MD5": "a5a9fec12f11348a66ce088cd87af3e6",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/kubejs.zip",
             "path": "files/kubejs-pack/1.0.0/kubejs-pack-1.0.0.zip"
           }
@@ -3954,8 +3954,8 @@
           "type": "File",
           "extractTo": "kubejs",
           "artifact": {
-            "size": 127604,
-            "MD5": "4a6cec9a79cbfe5574195a77a6859681",
+            "size": 126861,
+            "MD5": "a5a9fec12f11348a66ce088cd87af3e6",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/kubejs.zip",
             "path": "files/kubejs-pack/1.0.0/kubejs-pack-1.0.0.zip"
           }
@@ -5730,8 +5730,8 @@
           "type": "File",
           "extractTo": "kubejs",
           "artifact": {
-            "size": 127604,
-            "MD5": "4a6cec9a79cbfe5574195a77a6859681",
+            "size": 126861,
+            "MD5": "a5a9fec12f11348a66ce088cd87af3e6",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/kubejs.zip",
             "path": "files/kubejs-pack/1.0.0/kubejs-pack-1.0.0.zip"
           }
