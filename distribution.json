@@ -3681,6 +3681,17 @@
           }
         },
         {
+          "id": "rootrp:root-gravacao-fix:1.0.0",
+          "name": "rootgravacaofix-1.0.0",
+          "type": "ForgeMod",
+          "placeInMods": true,
+          "artifact": {
+            "size": 2812,
+            "MD5": "073295cd270ca25d5e20989361e82f88",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootgravacaofix-1.0.0.jar"
+          }
+        },
+        {
           "id": "rootrp:rootjobs:1.0.0",
           "name": "rootjobs-1.0.0",
           "type": "ForgeMod",
