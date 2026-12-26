@@ -1091,13 +1091,13 @@
           }
         },
         {
-          "id": "rootrp:root_origins:0.1.0",
-          "name": "root_origins-0.1.0",
+          "id": "rootrp:root_origins:0.1.1",
+          "name": "root_origins-0.1.1",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1499650,
-            "MD5": "b4eaa0fb834c5a56e62c9eda551358f3",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/root_origins-0.1.0.jar"
+            "size": 1542613,
+            "MD5": "947c796a91a811c86cb60bd76f1c2431",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/root_origins-0.1.1.jar"
           }
         },
         {
@@ -1105,8 +1105,8 @@
           "name": "root_skills-1.0.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 2820786,
-            "MD5": "dc52719af41a54a256b2c011a20755b2",
+            "size": 2937336,
+            "MD5": "279733850af267e724ceeaf2bf9eb4da",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/root_skills-1.0.0.jar"
           }
         },
@@ -1121,13 +1121,13 @@
           }
         },
         {
-          "id": "rootrp:rootarena:0.1.3",
-          "name": "rootarena-0.1.3",
+          "id": "rootrp:rootarena:0.1.4",
+          "name": "rootarena-0.1.4",
           "type": "ForgeMod",
           "artifact": {
-            "size": 360723,
-            "MD5": "c65f9faa17b398cd73f4f24c4617eb1b",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootarena-0.1.3.jar"
+            "size": 363144,
+            "MD5": "4b948235a5f34cc4d1414e3f76fa6507",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootarena-0.1.4.jar"
           }
         },
         {
@@ -1161,13 +1161,13 @@
           }
         },
         {
-          "id": "rootrp:rootlobby:0.1.1",
-          "name": "rootlobby-0.1.1",
+          "id": "rootrp:rootlobby:0.1.3",
+          "name": "rootlobby-0.1.3",
           "type": "ForgeMod",
           "artifact": {
-            "size": 86111,
-            "MD5": "10fe582f03d952c9405558f4613acac5",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootlobby-0.1.1.jar"
+            "size": 89058,
+            "MD5": "baa634d60e2ae4c27f519343ba296df5",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootlobby-0.1.3.jar"
           }
         },
         {
@@ -2509,13 +2509,13 @@
           }
         },
         {
-          "id": "rootrp:root_origins:0.1.0",
-          "name": "root_origins-0.1.0",
+          "id": "rootrp:root_origins:0.1.1",
+          "name": "root_origins-0.1.1",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1499650,
-            "MD5": "b4eaa0fb834c5a56e62c9eda551358f3",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/root_origins-0.1.0.jar"
+            "size": 1542613,
+            "MD5": "947c796a91a811c86cb60bd76f1c2431",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/root_origins-0.1.1.jar"
           }
         },
         {
@@ -2523,8 +2523,8 @@
           "name": "root_skills-1.0.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 2820786,
-            "MD5": "dc52719af41a54a256b2c011a20755b2",
+            "size": 2937336,
+            "MD5": "279733850af267e724ceeaf2bf9eb4da",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/root_skills-1.0.0.jar"
           }
         },
@@ -2539,13 +2539,13 @@
           }
         },
         {
-          "id": "rootrp:rootarena:0.1.3",
-          "name": "rootarena-0.1.3",
+          "id": "rootrp:rootarena:0.1.4",
+          "name": "rootarena-0.1.4",
           "type": "ForgeMod",
           "artifact": {
-            "size": 360723,
-            "MD5": "c65f9faa17b398cd73f4f24c4617eb1b",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootarena-0.1.3.jar"
+            "size": 363144,
+            "MD5": "4b948235a5f34cc4d1414e3f76fa6507",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootarena-0.1.4.jar"
           }
         },
         {
@@ -2579,13 +2579,13 @@
           }
         },
         {
-          "id": "rootrp:rootlobby:0.1.1",
-          "name": "rootlobby-0.1.1",
+          "id": "rootrp:rootlobby:0.1.3",
+          "name": "rootlobby-0.1.3",
           "type": "ForgeMod",
           "artifact": {
-            "size": 86111,
-            "MD5": "10fe582f03d952c9405558f4613acac5",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootlobby-0.1.1.jar"
+            "size": 89058,
+            "MD5": "baa634d60e2ae4c27f519343ba296df5",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootlobby-0.1.3.jar"
           }
         },
         {
@@ -3601,13 +3601,13 @@
           }
         },
         {
-          "id": "rootrp:root_origins:0.1.0",
-          "name": "root_origins-0.1.0",
+          "id": "rootrp:root_origins:0.1.1",
+          "name": "root_origins-0.1.1",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1499650,
-            "MD5": "b4eaa0fb834c5a56e62c9eda551358f3",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/root_origins-0.1.0.jar"
+            "size": 1542613,
+            "MD5": "947c796a91a811c86cb60bd76f1c2431",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/root_origins-0.1.1.jar"
           }
         },
         {
@@ -3615,8 +3615,8 @@
           "name": "root_skills-1.0.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 2820786,
-            "MD5": "dc52719af41a54a256b2c011a20755b2",
+            "size": 2937336,
+            "MD5": "279733850af267e724ceeaf2bf9eb4da",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/root_skills-1.0.0.jar"
           }
         },
@@ -3631,13 +3631,13 @@
           }
         },
         {
-          "id": "rootrp:rootarena:0.1.3",
-          "name": "rootarena-0.1.3",
+          "id": "rootrp:rootarena:0.1.4",
+          "name": "rootarena-0.1.4",
           "type": "ForgeMod",
           "artifact": {
-            "size": 360723,
-            "MD5": "c65f9faa17b398cd73f4f24c4617eb1b",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootarena-0.1.3.jar"
+            "size": 363144,
+            "MD5": "4b948235a5f34cc4d1414e3f76fa6507",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootarena-0.1.4.jar"
           }
         },
         {
@@ -3682,13 +3682,13 @@
           }
         },
         {
-          "id": "rootrp:rootlobby:0.1.1",
-          "name": "rootlobby-0.1.1",
+          "id": "rootrp:rootlobby:0.1.3",
+          "name": "rootlobby-0.1.3",
           "type": "ForgeMod",
           "artifact": {
-            "size": 86111,
-            "MD5": "10fe582f03d952c9405558f4613acac5",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootlobby-0.1.1.jar"
+            "size": 89058,
+            "MD5": "baa634d60e2ae4c27f519343ba296df5",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootlobby-0.1.3.jar"
           }
         },
         {
@@ -5205,13 +5205,13 @@
           }
         },
         {
-          "id": "rootrp:root_origins:0.1.0",
-          "name": "root_origins-0.1.0",
+          "id": "rootrp:root_origins:0.1.1",
+          "name": "root_origins-0.1.1",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1499650,
-            "MD5": "b4eaa0fb834c5a56e62c9eda551358f3",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/root_origins-0.1.0.jar"
+            "size": 1542613,
+            "MD5": "947c796a91a811c86cb60bd76f1c2431",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/root_origins-0.1.1.jar"
           }
         },
         {
@@ -5219,8 +5219,8 @@
           "name": "root_skills-1.0.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 2820786,
-            "MD5": "dc52719af41a54a256b2c011a20755b2",
+            "size": 2937336,
+            "MD5": "279733850af267e724ceeaf2bf9eb4da",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/root_skills-1.0.0.jar"
           }
         },
@@ -5235,13 +5235,13 @@
           }
         },
         {
-          "id": "rootrp:rootarena:0.1.3",
-          "name": "rootarena-0.1.3",
+          "id": "rootrp:rootarena:0.1.4",
+          "name": "rootarena-0.1.4",
           "type": "ForgeMod",
           "artifact": {
-            "size": 360723,
-            "MD5": "c65f9faa17b398cd73f4f24c4617eb1b",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootarena-0.1.3.jar"
+            "size": 363144,
+            "MD5": "4b948235a5f34cc4d1414e3f76fa6507",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootarena-0.1.4.jar"
           }
         },
         {
@@ -5275,13 +5275,13 @@
           }
         },
         {
-          "id": "rootrp:rootlobby:0.1.1",
-          "name": "rootlobby-0.1.1",
+          "id": "rootrp:rootlobby:0.1.3",
+          "name": "rootlobby-0.1.3",
           "type": "ForgeMod",
           "artifact": {
-            "size": 86111,
-            "MD5": "10fe582f03d952c9405558f4613acac5",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootlobby-0.1.1.jar"
+            "size": 89058,
+            "MD5": "baa634d60e2ae4c27f519343ba296df5",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootlobby-0.1.3.jar"
           }
         },
         {
@@ -6750,13 +6750,13 @@
           }
         },
         {
-          "id": "rootrp:root_origins:0.1.0",
-          "name": "root_origins-0.1.0",
+          "id": "rootrp:root_origins:0.1.1",
+          "name": "root_origins-0.1.1",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1499650,
-            "MD5": "b4eaa0fb834c5a56e62c9eda551358f3",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/root_origins-0.1.0.jar"
+            "size": 1542613,
+            "MD5": "947c796a91a811c86cb60bd76f1c2431",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/root_origins-0.1.1.jar"
           }
         },
         {
@@ -6764,8 +6764,8 @@
           "name": "root_skills-1.0.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 2820786,
-            "MD5": "dc52719af41a54a256b2c011a20755b2",
+            "size": 2937336,
+            "MD5": "279733850af267e724ceeaf2bf9eb4da",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/root_skills-1.0.0.jar"
           }
         },
@@ -6780,13 +6780,13 @@
           }
         },
         {
-          "id": "rootrp:rootarena:0.1.3",
-          "name": "rootarena-0.1.3",
+          "id": "rootrp:rootarena:0.1.4",
+          "name": "rootarena-0.1.4",
           "type": "ForgeMod",
           "artifact": {
-            "size": 360723,
-            "MD5": "c65f9faa17b398cd73f4f24c4617eb1b",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootarena-0.1.3.jar"
+            "size": 363144,
+            "MD5": "4b948235a5f34cc4d1414e3f76fa6507",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootarena-0.1.4.jar"
           }
         },
         {
@@ -6820,13 +6820,13 @@
           }
         },
         {
-          "id": "rootrp:rootlobby:0.1.1",
-          "name": "rootlobby-0.1.1",
+          "id": "rootrp:rootlobby:0.1.3",
+          "name": "rootlobby-0.1.3",
           "type": "ForgeMod",
           "artifact": {
-            "size": 86111,
-            "MD5": "10fe582f03d952c9405558f4613acac5",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootlobby-0.1.1.jar"
+            "size": 89058,
+            "MD5": "baa634d60e2ae4c27f519343ba296df5",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootlobby-0.1.3.jar"
           }
         },
         {
