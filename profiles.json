@@ -118,6 +118,7 @@
         "mossylib",
         "necronomicon",
         "packetfixer",
+        "pv_addon_soundphysics",
         "resourcefulconfig",
         "rightclickharvest",
         "scalablelux",
@@ -256,6 +257,7 @@
         "farsight_view",
         "gml",
         "iris",
+        "pv_addon_soundphysics",
         "sodiumdynamiclights",
         "sound_physics_remastered",
         "spatial_gui"
