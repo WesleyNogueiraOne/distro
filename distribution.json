@@ -1141,13 +1141,13 @@
           }
         },
         {
-          "id": "rootrp:rootadmin:0.5.2",
-          "name": "rootadmin-0.5.2",
+          "id": "rootrp:rootadmin:0.5.3",
+          "name": "rootadmin-0.5.3",
           "type": "ForgeMod",
           "artifact": {
-            "size": 3043105,
-            "MD5": "50ba3f8c5d9e9a12cee9038df29166c8",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.5.2.jar"
+            "size": 3043287,
+            "MD5": "1657271fe8f360aaff4c5d9c5e4e8e83",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.5.3.jar"
           }
         },
         {
@@ -1258,6 +1258,16 @@
             "size": 608054,
             "MD5": "78c820ea10471a4f0c3fbba139ce304d",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootpets-0.2.1.jar"
+          }
+        },
+        {
+          "id": "rootrp:rootrastro:0.1.0",
+          "name": "rootrastro-0.1.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 201206,
+            "MD5": "018a7fd06a28e6b1a79776a2bdc1466c",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootrastro-0.1.0.jar"
           }
         },
         {
@@ -2599,13 +2609,13 @@
           }
         },
         {
-          "id": "rootrp:rootadmin:0.5.2",
-          "name": "rootadmin-0.5.2",
+          "id": "rootrp:rootadmin:0.5.3",
+          "name": "rootadmin-0.5.3",
           "type": "ForgeMod",
           "artifact": {
-            "size": 3043105,
-            "MD5": "50ba3f8c5d9e9a12cee9038df29166c8",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.5.2.jar"
+            "size": 3043287,
+            "MD5": "1657271fe8f360aaff4c5d9c5e4e8e83",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.5.3.jar"
           }
         },
         {
@@ -2716,6 +2726,16 @@
             "size": 608054,
             "MD5": "78c820ea10471a4f0c3fbba139ce304d",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootpets-0.2.1.jar"
+          }
+        },
+        {
+          "id": "rootrp:rootrastro:0.1.0",
+          "name": "rootrastro-0.1.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 201206,
+            "MD5": "018a7fd06a28e6b1a79776a2bdc1466c",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootrastro-0.1.0.jar"
           }
         },
         {
@@ -3721,13 +3741,13 @@
           }
         },
         {
-          "id": "rootrp:rootadmin:0.5.2",
-          "name": "rootadmin-0.5.2",
+          "id": "rootrp:rootadmin:0.5.3",
+          "name": "rootadmin-0.5.3",
           "type": "ForgeMod",
           "artifact": {
-            "size": 3043105,
-            "MD5": "50ba3f8c5d9e9a12cee9038df29166c8",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.5.2.jar"
+            "size": 3043287,
+            "MD5": "1657271fe8f360aaff4c5d9c5e4e8e83",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.5.3.jar"
           }
         },
         {
@@ -3849,6 +3869,16 @@
             "size": 608054,
             "MD5": "78c820ea10471a4f0c3fbba139ce304d",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootpets-0.2.1.jar"
+          }
+        },
+        {
+          "id": "rootrp:rootrastro:0.1.0",
+          "name": "rootrastro-0.1.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 201206,
+            "MD5": "018a7fd06a28e6b1a79776a2bdc1466c",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootrastro-0.1.0.jar"
           }
         },
         {
@@ -5365,13 +5395,13 @@
           }
         },
         {
-          "id": "rootrp:rootadmin:0.5.2",
-          "name": "rootadmin-0.5.2",
+          "id": "rootrp:rootadmin:0.5.3",
+          "name": "rootadmin-0.5.3",
           "type": "ForgeMod",
           "artifact": {
-            "size": 3043105,
-            "MD5": "50ba3f8c5d9e9a12cee9038df29166c8",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.5.2.jar"
+            "size": 3043287,
+            "MD5": "1657271fe8f360aaff4c5d9c5e4e8e83",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.5.3.jar"
           }
         },
         {
@@ -5482,6 +5512,16 @@
             "size": 608054,
             "MD5": "78c820ea10471a4f0c3fbba139ce304d",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootpets-0.2.1.jar"
+          }
+        },
+        {
+          "id": "rootrp:rootrastro:0.1.0",
+          "name": "rootrastro-0.1.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 201206,
+            "MD5": "018a7fd06a28e6b1a79776a2bdc1466c",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootrastro-0.1.0.jar"
           }
         },
         {
@@ -6940,13 +6980,13 @@
           }
         },
         {
-          "id": "rootrp:rootadmin:0.5.2",
-          "name": "rootadmin-0.5.2",
+          "id": "rootrp:rootadmin:0.5.3",
+          "name": "rootadmin-0.5.3",
           "type": "ForgeMod",
           "artifact": {
-            "size": 3043105,
-            "MD5": "50ba3f8c5d9e9a12cee9038df29166c8",
-            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.5.2.jar"
+            "size": 3043287,
+            "MD5": "1657271fe8f360aaff4c5d9c5e4e8e83",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootadmin-0.5.3.jar"
           }
         },
         {
@@ -7057,6 +7097,16 @@
             "size": 608054,
             "MD5": "78c820ea10471a4f0c3fbba139ce304d",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootpets-0.2.1.jar"
+          }
+        },
+        {
+          "id": "rootrp:rootrastro:0.1.0",
+          "name": "rootrastro-0.1.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 201206,
+            "MD5": "018a7fd06a28e6b1a79776a2bdc1466c",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootrastro-0.1.0.jar"
           }
         },
         {
