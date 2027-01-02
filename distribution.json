@@ -1181,6 +1181,16 @@
           }
         },
         {
+          "id": "rootrp:rootestacoes:0.5.1",
+          "name": "rootestacoes-0.5.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 230131,
+            "MD5": "a60e7185ffd1b20b0edb6476df0b1357",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootestacoes-0.5.1.jar"
+          }
+        },
+        {
           "id": "rootrp:rootjobs:1.0.0",
           "name": "rootjobs-1.0.0",
           "type": "ForgeMod",
@@ -2649,6 +2659,16 @@
           }
         },
         {
+          "id": "rootrp:rootestacoes:0.5.1",
+          "name": "rootestacoes-0.5.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 230131,
+            "MD5": "a60e7185ffd1b20b0edb6476df0b1357",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootestacoes-0.5.1.jar"
+          }
+        },
+        {
           "id": "rootrp:rootjobs:1.0.0",
           "name": "rootjobs-1.0.0",
           "type": "ForgeMod",
@@ -3778,6 +3798,16 @@
             "size": 33795,
             "MD5": "604152a25b31f51db643d0959dc1a4c8",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootespelhos-0.1.1.jar"
+          }
+        },
+        {
+          "id": "rootrp:rootestacoes:0.5.1",
+          "name": "rootestacoes-0.5.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 230131,
+            "MD5": "a60e7185ffd1b20b0edb6476df0b1357",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootestacoes-0.5.1.jar"
           }
         },
         {
@@ -5435,6 +5465,16 @@
           }
         },
         {
+          "id": "rootrp:rootestacoes:0.5.1",
+          "name": "rootestacoes-0.5.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 230131,
+            "MD5": "a60e7185ffd1b20b0edb6476df0b1357",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootestacoes-0.5.1.jar"
+          }
+        },
+        {
           "id": "rootrp:rootjobs:1.0.0",
           "name": "rootjobs-1.0.0",
           "type": "ForgeMod",
@@ -7017,6 +7057,16 @@
             "size": 33795,
             "MD5": "604152a25b31f51db643d0959dc1a4c8",
             "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootespelhos-0.1.1.jar"
+          }
+        },
+        {
+          "id": "rootrp:rootestacoes:0.5.1",
+          "name": "rootestacoes-0.5.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 230131,
+            "MD5": "a60e7185ffd1b20b0edb6476df0b1357",
+            "url": "https://github.com/WesleyNogueiraOne/modpack/releases/download/v2.0/rootestacoes-0.5.1.jar"
           }
         },
         {
